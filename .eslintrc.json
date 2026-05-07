@@ -1,0 +1,10 @@
+{
+  "extends": "next",
+  "rules": {
+    "react-hooks/rules-of-hooks": "error",
+    "react-hooks/exhaustive-deps": "off",
+    "react-hooks/purity": "off",
+    "react-hooks/set-state-in-effect": "off"
+  }
+}
+
